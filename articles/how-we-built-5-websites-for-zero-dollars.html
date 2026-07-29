@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How We Built and Launched 5 Websites for $0: A Zera Technologies Case Study</title>
+<meta name="description" content="A behind-the-scenes case study of how Zera Technologies built and launched a portfolio of websites, including this one, using an entirely free tool stack.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.prositeshub.com/articles/how-we-built-5-websites-for-zero-dollars.html">
+<meta property="og:title" content="How We Built and Launched 5 Websites for $0: A Zera Technologies Case Study">
+<meta property="og:description" content="A behind-the-scenes case study of how Zera Technologies built and launched a portfolio of websites, including this one, using an entirely free tool stack.">
+<meta property="og:image" content="https://www.prositeshub.com/og-image.png">
+<meta property="og:image:secure_url" content="https://www.prositeshub.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How We Built and Launched 5 Websites for $0: A Zera Technologies Case Study">
+<meta name="twitter:description" content="A behind-the-scenes case study of how Zera Technologies built and launched a portfolio of websites, including this one, using an entirely free tool stack.">
+<meta name="twitter:image" content="https://www.prositeshub.com/og-image.png">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a href="../index.html" class="logo">ProSites<span>Hub</span></a>
+    <nav class="site">
+      <a href="../index.html">Guides</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>How We Built and Launched 5 Websites for $0: A Zera Technologies Case Study</h1>
+    <p class="byline">Updated July 2026 · Case Study</p>
+    <div class="article-body">
+      <p>ProSitesHub is itself an example of the thing it writes about: a real, live website built entirely on free tools. Here's the exact stack, documented as we used it — partly because it's a useful reference, and partly because transparency about the process is more interesting than another generic "how to start a website" post.</p>
+
+      <h2>The stack</h2>
+      <table class="compare">
+        <tr><th>Layer</th><th>Tool</th><th>Cost</th></tr>
+        <tr><td>Code hosting</td><td>GitHub</td><td>Free</td></tr>
+        <tr><td>Deployment</td><td>Vercel (Hobby tier)</td><td>Free</td></tr>
+        <tr><td>Domain DNS</td><td>Hostinger (domains already owned)</td><td>Domain cost only</td></tr>
+        <tr><td>Analytics</td><td>Google Analytics 4</td><td>Free</td></tr>
+        <tr><td>Search visibility</td><td>Google Search Console</td><td>Free</td></tr>
+      </table>
+
+      <h2>Why static sites</h2>
+      <p>Each site in the portfolio — including this one — is a static HTML/CSS build with no server-side backend. Static sites deploy instantly, cost nothing to host at this scale on Vercel's free tier, and are fast by default, which matters for both visitors and search ranking.</p>
+
+      <h2>The deploy pipeline</h2>
+      <p>Every site follows the same repeatable sequence: push the site files to a GitHub repository, connect that repository to a new Vercel project, then point the domain's DNS at Vercel (an A record for the root domain, a CNAME for www). From that point, every future update is just a new commit — Vercel redeploys automatically.</p>
+
+      <h2>Getting analytics right</h2>
+      <p>GA4 and Search Console are set up before the first real visitor arrives, not after — waiting means losing early data that's genuinely useful once you start comparing what content performs. Search Console's domain-property verification uses a DNS TXT record, which covers the root domain and all subdomains (including www) with a single verification.</p>
+
+      <h2>What actually took the most time</h2>
+      <p>Not the deployment — that part is mechanical once you've done it once. The time sink was, unsurprisingly, writing content that's actually useful rather than generic. Every comparison article on this stack of sites is built from checking current pricing pages and product documentation directly, because outdated "best of" lists are one of the most common complaints about this kind of content.</p>
+
+      <div class="callout"><strong>Quick take:</strong> a real, multi-site portfolio can run entirely on free infrastructure — the constraint isn't tooling cost, it's the time to write content worth publishing.</div>
+
+      <h2>The bottom line</h2>
+      <p>If you're following our <a href="../articles/how-to-launch-a-website-for-free.html">guide to launching a website for free</a>, this is the same stack in production, not a theoretical example. Zero-cost infrastructure is no longer a compromise — it's a legitimate way to run a real project.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy.html">Privacy Policy</a></nav>
+    <p>&copy; 2026 ProSitesHub, a property of <a href="https://zeratech.io/" target="_blank" rel="noopener noreferrer">Zera Technologies</a>. All rights reserved.</p>
+    <p class="credit">Designed and developed by <a href="https://zeratech.io/" target="_blank" rel="noopener noreferrer">Zera Technologies</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
