@@ -112,3 +112,39 @@ footer.site nav a { margin: 0 10px; color: var(--muted); }
 
 .legal h2 { margin-top: 26px; }
 .legal p, .legal li { color: var(--ink); font-size: 15px; }
+
+/* Zera Technologies call to action */
+.cta {
+  max-width: 760px;
+  margin: 40px 0 0;
+  padding: 22px 24px;
+  border: 1px solid var(--teal);
+  border-radius: 12px;
+  background: #ecfeff;
+}
+.cta h2 { margin: 0 0 8px; font-size: 20px; }
+.cta p { margin: 0 0 14px; font-size: 15.5px; }
+.cta .cta-actions { margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+}
+.btn:hover { background: var(--teal-dark); text-decoration: none; }
+.btn-alt { background: #fff; color: var(--teal-dark); border: 1px solid var(--teal); }
+.btn-alt:hover { background: #f0fdff; }
+
+footer.site .contact-line { font-size: 13.5px; color: var(--ink); }
+
+/* Mobile */
+@media (max-width: 600px) {
+  header.site .wrap { flex-wrap: wrap; gap: 8px; }
+  nav.site a { margin: 0 16px 0 0; }
+  h1 { font-size: 26px; }
+  .article-body { overflow-x: auto; }
+  table.compare { font-size: 13.5px; }
+}
