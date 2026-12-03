@@ -148,3 +148,6 @@ footer.site .contact-line { font-size: 13.5px; color: var(--ink); }
   .article-body { overflow-x: auto; }
   table.compare { font-size: 13.5px; }
 }
+
+.crumbs { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+.article-grid.featured .article-card { border-color: var(--teal); background: #f0fdff; }
